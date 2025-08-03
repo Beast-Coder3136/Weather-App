@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="Assets/clipart1295102.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+
+</head>
+
+<body>
+  <div class="body">
+    <div class="left">
+
+        <input type="text" name="city" id="city" placeholder="City">
+        <i class="fa-solid fa-magnifying-glass search"></i>
+        
+      <div class="input">
+
+      </div>
+      <img src="assets/message/search-city.png" alt="weahter" class="image">
+      <div class="temp-location">
+        <span class="temp">35&#8451</span>
+
+      </div>
+      <span class="feels-like feels_like">Feels like </span>
+      <span class="location">
+        <p><i class="fa-solid fa-location-dot"></i> Delhi</p>
+      </span>
+
+      <video class="weather-loop" autoplay loop muted src="assets/Videos/thunderstorm.mp4" type="video/mp4">
+      </video>
+
+    </div>
+
+    <div class="right-box">
+      <div class="header">
+        <span class="date-time">Monday , 16 july 2025</span>
+        <span class="time">17:20</span>
+      </div>
+
+      <h3>Todays Highlight</h3>
+      <div class="info">
+        <div class="info-row">
+          <div class="cards1">
+            <p>Humidity</p>
+            <span class="value">
+              <i class="fa-solid fa-droplet icon-humidity"></i>
+              <span class="humidity">65%</span>
+            </span>
+          </div>
+          <div class="cards1">
+            <p>Wind Speed</p>
+            <span class="value">
+              <i class="fa-solid fa-wind icon-wind"></i>
+              <span class="wind">
+                65km/h
+              </span>
+            </span>
+          </div>
+          <div class="cards1">
+            <p>Pressure</p>
+            <span class="value">
+              <i class="fas fa-gauge-high icon-pressure"></i>
+              <span class="pressure">
+                65hPa
+              </span>
+            </span>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="cards1">
+            <p>Visibility </p>
+            <span class="value">
+              <i class="fa-solid fa-binoculars icon-visibility "></i>
+              <span class="Visibility">
+                65km
+              </span>
+            </span>
+          </div>
+          <div class="cards1">
+            <p>Max Temperature</p>
+            <span class="value ">
+              <i class="fas fa-temperature-high icon-temperature "></i>
+              <span class="temp_max">
+                65℃
+              </span>
+            </span>
+          </div>
+          <div class="cards1">
+            <p>Min Temperature</p>
+            <span class="value ">
+              <i class="fas fa-temperature-low icon-temperature "></i>
+              <span class="temp_min">
+                65℃
+              </span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>

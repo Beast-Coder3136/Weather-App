@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: #000;
+    font-family: "Montserrat" ,Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-image: url(assets/bg.jpg);
+    background-size: cover;
+    justify-content: center;
+    background: linear-gradient(to bottom, #90e0ef, #ffffff);
+
+
+}
+.body{
+    height: 80%;
+    width: 80%;
+    display: flex;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 1rem 0;
+}
+.left{
+    width: 25%;
+    justify-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5rem;    
+    margin: 0.25rem;
+    
+    z-index: 1;
+    margin: 0.5rem 0.25rem 0.5rem 0.5rem;
+    border-right: 1.5px solid rgba(0, 0, 0, 0.5);
+    
+}
+#city{
+
+    width: 90%;
+    height: 30px;
+    border-radius: 1rem; 
+    padding-left: 0.5rem;
+    border: 1px solid black ;
+    
+}
+
+.search{
+    position: relative;
+    top: -1.5rem;
+    left: 43%;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    border: none;
+    margin-right: 0px;
+    cursor: pointer;
+}
+.search:hover{
+    opacity: 0.6;
+}
+.left>.image{
+    width: 100%;
+    height: 30%;
+    margin: 0.4rem 0 0.5rem 0;
+}
+.left .temp-location{
+   display: flex;
+    width: 100%;
+    height: 40px;
+    justify-content: space-between;
+    padding: 0 1rem;
+}
+.temp{
+ font-size: 45px;
+ align-self: center;
+ 
+}
+
+
+.left .feels-like{
+    width: 100%;
+    margin : 1rem 0 1rem 0;
+    text-align: start;
+    font-size: 15px;
+    font-weight: 600;
+}
+.left .location{
+    margin :0.4rem 0;
+    margin-bottom : 0.2rem;
+    font-weight: 500 ;
+    align-self: flex-start;
+    font-size: 1.25rem;
+}
+.location i{
+    margin-right: 0.25rem;
+    color: #DC143C;
+}
+
+.left .weather-loop{
+    width: 93%;
+    height: 20%;
+    margin: 0.5rem 0;
+    border-radius: 0.5rem;
+    align-self: start;
+    object-fit: cover;
+    
+}
+
+.right-box{
+    flex-grow: 1;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding : 1rem 1rem 0.5rem 1rem;
+
+    margin: 0.5rem 0.5rem 0.5rem 0.25rem;
+}
+.header{
+    width: 100%;
+    height: 10%;
+    margin: 0 0.5rem 0.5rem 0 ;
+    justify-content: space-between;
+    align-content: center;
+    display: flex;
+}
+.header span{
+  padding: 0 1rem;
+  color: #2F4F4F;
+  
+}
+
+
+h3{
+    margin: 0.75rem 0  1rem 0;
+    padding: 0 1rem;
+    
+}
+.info{
+    margin-top: 0.75rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.info-row{
+    width: 100%;
+    display: flex;
+    
+    justify-content: space-between;
+}
+.cards1{
+    width: 30%;
+   
+    /* border: 1px solid black; */
+    margin: 0 0.5rem;
+   border-radius: 0.75rem;    
+    display: flex;
+     flex-direction: column;
+    align-items: center;
+    background-color: #EAF6FF;
+   box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+   color: #2F4F4F;
+ 
+}
+.cards1:hover{
+    transform: scale(1.02);
+}
+.cards1 p{
+    text-align: center;
+    font-size: 15px;
+    margin-top: 1rem ;
+    color: #2F4F4F;
+    font-weight: 700;
+}
+
+
+.cards1 .value {
+    font-size: 1.5rem;
+    margin: 10px;
+    color: #00B4D8;
+
+    font-weight: 600;
+
+}
+.value span{
+  font-size: 1.125rem;
+ color: #2F4F4F; 
+ font-weight: 500;
+}
+.icon-humidity{
+  color: #00BFFF;
+}
+.icon-wind {
+  color: #4682B4;
+}
+
+.icon-pressure {
+  color: #708090;
+}
+.icon-visibility {
+  color: #008080;
+}
+.icon-temperature {
+  color: #F77F00;
+
+}
+
+@media(max-width:660px){
+    body{
+        height: auto;
+    }
+    .body{
+       flex-direction: column;
+       height: 100%;
+       gap: 10px;
+    }
+    .left{
+      align-self: center;
+      width: 80%;
+      border: none;
+      border-bottom: 2px solid rgba(0, 0, 0, 0.5);
+    }
+        .left .weather-loop{
+        width: 100%;
+        height: 6.25rem;
+    }
+    .right-box{
+        flex-grow: 2;
+    }
+    .info{
+        gap : 0.75rem;
+    }
+
+}
+
+@media(max-width:480px){
+    .info{
+        flex-direction: column;
+    }
+    
+    .info-row{
+        flex-direction:column;
+         align-items: center;
+    }
+    .cards1{
+        width: 90%;
+        margin-bottom: 1rem;
+    }
+
+
+    .left{
+        width: 80%;
+    }
+}
+
+
+
