@@ -98,25 +98,25 @@ function setVideo(id){
     let video = document.querySelector(".weather-loop");
 
     if(200<=id && id<= 232){
-        video.setAttribute("src","assets/Videos/thunderstorm.mp4");
+        video.setAttribute("src","assets/Images/thunderstorm.png");
     }
     else if(300<=id && id<= 321){
-        video.setAttribute("src","assets/Videos/drizzle.mp4");
+        video.setAttribute("src","assets/Images/drizzle.jpg");
     }
     else if(500<=id && id<= 531){
-        video.setAttribute("src","assets/Videos/rain.mp4");
+        video.setAttribute("src","assets/Images/rainy.png");
     }
     else if(600<=id && id<= 622){
-        video.setAttribute("src","assets/Videos/snowy.mp4");
+        video.setAttribute("src","assets/Images/snowy.png");
     }
     else if(700<=id && id<= 781){
-        video.setAttribute("src","assets/Videos/atmosphere.mp4");
+        video.setAttribute("src","assets/Images/atmosphere.png");
     }
     else if (id == 800){
-        video.setAttribute("src","assets/Videos/clear_sky.MOV");
+        video.setAttribute("src","assets/Images/clear_sky.png");
     }
     else if (801<= id && id<=804 ){
-        video.setAttribute("src","assets/Videos/cloudy.mov");
+        video.setAttribute("src","assets/Images/Cloudy.png");
     }
     else {
         image.setAttribute("src","assets/message/not-found.png");
